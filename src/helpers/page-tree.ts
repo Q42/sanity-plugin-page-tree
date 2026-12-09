@@ -1,4 +1,7 @@
-import { groupBy, omit, orderBy, sortBy } from 'lodash';
+import groupBy from 'lodash/groupBy.js';
+import omit from 'lodash/omit.js';
+import orderBy from 'lodash/orderBy.js';
+import sortBy from 'lodash/sortBy.js';
 
 import {
   NestedPageTreeItem,
