@@ -1,5 +1,6 @@
 import { Stack, Text } from '@sanity/ui';
-import { Reference, SlugInputProps, SlugValue, useEditState, useFormValue } from 'sanity';
+import { Reference, SlugInputProps, SlugValue, useFormValue } from 'sanity';
+import { useEditState } from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy';
 
 import { usePageTreeItem } from '../hooks/usePageTreeItem';
 import { PageTreeConfig } from '../types';

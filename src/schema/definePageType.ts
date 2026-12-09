@@ -1,4 +1,4 @@
-import { compact } from 'lodash';
+import compact from 'lodash/compact.js';
 import { defineField, defineType, DocumentDefinition, SlugOptions } from 'sanity';
 
 import { PageTreeField } from '../components/PageTreeField';

@@ -1,6 +1,6 @@
 import { AddIcon, SearchIcon } from '@sanity/icons';
 import { Box, Button, Flex, Text, TextInput } from '@sanity/ui';
-import { without } from 'lodash';
+import without from 'lodash/without.js';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useClient } from 'sanity';
 import { useRouter } from 'sanity/router';
